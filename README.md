@@ -74,3 +74,4 @@ sudo apt install python3-tk
 Chúc bạn học tốt và tự tin chinh phục kỳ thi!
 # Pync_learning
 # Pync_learning
+# Pync_learning
